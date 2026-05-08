@@ -1,0 +1,12 @@
+h1{
+  background:rgb(126, 34, 34);
+  background-color:aqua;
+  font-style:italic;
+  
+}
+button{
+  padding:0 10px;
+  background-color:blue;
+  color:white;
+  border-radius:5px;
+}
